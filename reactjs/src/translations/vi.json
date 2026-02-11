@@ -1,0 +1,90 @@
+{
+    "homeheader": {
+        "speciality" : "Chuyên khoa",
+        "searchdoctor" : "Tìm bác sĩ chuyên khoa",
+        "heath-facility" : "Cở sở y tế",
+        "select-hospital-clinic": "Chọn bệnh viện phòng khám",
+        "doctor": "Bác sĩ",
+        "Choose-a-good-doctor":"Chọn bác sĩ giỏi",
+        "Examination-package" : "Gói khám",
+        "General-health-check-up": "Khám sức khỏe tổng quát",
+        "Support" : "� Hỗ trợ",
+        "Welcome" : "Xin chào, "
+
+
+
+
+    },
+
+     "banner" : {
+        "title1" : "NỀN TẢNG Y TẾ",
+        "title2" : "CHĂM SÓC SỨC KHỎE TOÀN DIỆN",
+
+        "child1" : "Khám chuyên khoa",
+        "child2" : "Khám từ xa",
+        "child3" : "Khám tổng quát",
+        "child4" : "Xét nghiệm y học",
+        "child5" : "Sức khỏe tinh thần",
+        "child6" : "Khám nha khoa"
+
+
+
+
+
+    },
+
+    
+    "menu": {
+        "system": {
+            "header": "Hệ thống",
+            "system-administrator": {
+                "header": "Quản trị hệ thống",
+                "user-manage": "Quản lý người sử dụng",
+                "user-redux": "Quản lý user-redux",
+                "register-package-group-or-account": "Đăng ký gói dịch vụ cho nhóm/tài khoản"
+            },
+            "system-parameter": {
+                "header": "Tham số hệ thống"
+            }
+        },
+
+        "admin" : {
+            "manage-user" : "Người dùng ", 
+            "manage-doctor" : "Quản lí bác sĩ ",
+            "manage-admin" : "Quản lí admin ",
+            "crud" : "CRUD user",
+            "crud-redux" : "CRUD redux",
+            "clinic": "Phòng khám",
+            "manage-clinic": "Quản lí phòng khám",
+            "specialty" : "Chuyên khoa",
+            "manage-specialty" : "Quản lí chuyên khoa",
+            "handbook" : "Cẩm nang",
+            "manage-handbook" : "Quản lí cẩm nang"
+            
+        }
+    },
+
+    "manage-user": {
+        "add" : "Thêm mới người dùng",
+        "email" : "Email",
+        "password" : "Mật khẩu",
+        "firstname" : "Tên",
+        "lastname" : "Họ",
+        "address" : "Địa chỉ",
+        "phonenumber" :" Số điện thoại",
+        "gender" : "Giới tính",
+        "position" : "Vị trí",
+        "roleID" : "Chức danh",
+        "save" : "Lưu người dùng",
+        "image" :"Ảnh đại diện",
+        "edit": "Lưu thay đổi"
+
+    },
+
+
+    "homepage" : {
+        "out-stading-doctor" : " Bác sĩ nổi bật",
+        "more-information" : "Xem thêm"
+    }
+}
+    

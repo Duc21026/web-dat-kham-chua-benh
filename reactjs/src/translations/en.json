@@ -1,0 +1,89 @@
+{
+    "homeheader": {
+        "speciality" : "Medical specialty",
+        "searchdoctor" : "Find a doctor by specialty",
+        "heath-facility" : "Heath facility",
+        "select-hospital-clinic": "Select hospital clinic",
+        "doctor": "Doctor",
+        "Choose-a-good-doctor":"Choose a good doctor",
+        "Examination-package" : "Examination package",
+        "General-health-check-up": "General health check-up",
+        "Support" : "� Support",
+        "Welcome" : "Welcome, "
+
+
+    },
+
+    "banner" : {
+        "title1" : "MEDICAL PLATFORM",
+        "title2" : "COMPREHENSIVE HEALTH CARE",
+        "child1" : "Specialized examination",
+        "child2" : "Remote examination",
+        "child3" : "General examination",
+        "child4" : "Medical tests",
+        "child5" : "Mental health",
+        "child6" : "Dental examination"
+
+
+
+
+    },
+
+
+
+    
+    "menu": {
+        "system": {
+            "header": "System",
+            "system-administrator": {
+                "header": "System Administrator",
+                "user-manage": "User manage",
+                "user-redux": "Manage using  manage",
+                "register-package-group-or-account": "Register service package for group/account"
+            },
+            "system-parameter": {
+                "header": "System-parameter"
+            }
+        },
+
+        "admin" : {
+            "manage-user" : "Users System ", 
+            "manage-doctor" : "Doctor Manage ",
+            "manage-admin" : "Admin Manage ",
+            "crud" : "CRUD user",
+            "crud-redux" : "CRUD redux",
+            "clinic": "Clinic",
+            "manage-clinic": "Clinic Manage",
+            "specialty" : "Specialty",
+            "manage-specialty" : "Specialty Manage",
+            "handbook" : "Handbook",
+            "manage-handbook" : "Handbook Manage"
+            
+        }
+    },
+
+    "manage-user": {
+        "add" : "add a new user",
+        "email" : "Email",
+        "password" : "Password",
+        "firstname" : "Firstname",
+        "lastname" : "Lastname",
+        "address" : "Address",
+        "phonenumber" :"Phonenumber",
+        "gender" : "Gender",
+        "position" : "Position",
+        "roleID" : "Role",
+        "save" : "Save",
+        "image" :"Avatar",
+        "edit": "Edit user "
+
+
+    },
+
+
+    "homepage" : {
+        "out-stading-doctor" : "Outstading doctor last week",
+        "more-information" : "More information"
+    }
+}
+    
